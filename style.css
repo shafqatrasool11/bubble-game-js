@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Gilroy";
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+}
+
+#main{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(159, 242, 163);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#pannel{
+    background-color: #fff;
+    width: 80%;
+    height: 80%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#ptop{
+    background-color: rgb(93, 148, 96);
+    width: 100%;
+    height: 100px;
+    padding: 0px 25%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fff;
+}
+
+.box{
+    background-color: #fff;
+    color: #0f5c1d;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.elem{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#pbtm{
+    width: 100%;
+    height: calc(100% - 100px);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.bubble{
+    width: 70px;
+    height: 70px;
+    background-color: rgb(53, 81, 54);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.bubble:hover{
+    cursor: pointer;
+    background-color: rgb(28, 44, 29) ;
+}
